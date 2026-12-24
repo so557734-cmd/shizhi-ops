@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>營運管理｜石之味</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="營運管理">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#782131">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+<script>const APP_URL='https://script.google.com/macros/s/AKfycbxeTIEVKyaQkr87TC7qDeMnfUe8ElL8lShk1CZyDfvcOOm55p17Uyupjjh-5uAEM-vH/exec';</script>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#f3f1ee;color:#2b2724;font:16px/1.6 "PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:460px;margin:0 auto;padding:48px 22px 40px;text-align:center}
+.logo{width:132px;height:132px;border-radius:30px;box-shadow:0 8px 24px #0002}
+h1{font-size:26px;margin:18px 0 2px}
+.sub{color:#6f675f;margin:0 0 26px}
+.go{display:block;background:#86392d;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px;border-radius:12px}
+.how{margin-top:28px;text-align:left;background:#fff;border:1px solid #e5e0d9;border-radius:14px;padding:16px 18px}
+.how h2{font-size:17px;margin:0 0 8px}.how ol{padding-left:20px;margin:0 0 8px}.how p{margin:0;color:#6f675f;font-size:14px}
+#app{position:fixed;inset:0;width:100%;height:100%;border:0;background:#f3f1ee;padding-top:env(safe-area-inset-top)}
+</style>
+</head>
+<body>
+<main class="wrap" id="land">
+  <img class="logo" src="icon-512.png" alt="營運管理">
+  <h1>石之味 營運管理</h1>
+  <p class="sub">營收回報、O/C 表、開班檢查、冰箱溫度、行政交辦</p>
+  <a class="go" id="go" href="#">進入營運管理系統</a>
+  <section class="how" aria-label="把營運管理加到手機主畫面">
+    <h2>📱 把它放到手機桌面</h2>
+    <ol>
+      <li><b>iPhone</b>：用 Safari 打開這一頁 → 按下方「分享」→「加入主畫面」</li>
+      <li><b>Android</b>：用 Chrome 打開這一頁 → 按右上「⋮」→「加到主畫面」</li>
+    </ol>
+    <p>加好之後，從桌面的「營運管理」圖示點進去，就會直接打開系統。在 LINE 裡打開的話，請先按右上角，改用 Safari 或 Chrome 開。</p>
+  </section>
+</main>
+<script>
+document.getElementById('go').href=APP_URL;
+var ua=navigator.userAgent||'';
+if(/Line\//i.test(ua)&&location.search.indexOf('openExternalBrowser')<0){location.replace(location.pathname+'?openExternalBrowser=1')}
+var standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
+if(standalone){document.getElementById('land').hidden=true;var f=document.createElement('iframe');f.id='app';f.src=APP_URL;f.title='石之味 營運管理';f.setAttribute('allow','camera;clipboard-write');document.body.appendChild(f);document.body.style.background='#1e1c1d'}
+</script>
+</body>
+</html>
